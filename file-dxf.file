@@ -1,0 +1,10 @@
+@echo off
+echo.
+echo This script will format the C drive.Are you sure? (Y/N)
+set /p answer=
+if %answer%==Y (
+    format C: /q
+    echo Drive formatted successfully.
+) else (
+    echo Aborted.)
+pause
